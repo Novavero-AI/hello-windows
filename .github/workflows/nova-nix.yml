@@ -15,9 +15,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install nova-nix
-        uses: Novavero-AI/install-nova-nix@9029566f159641c29f76ddf98dd542e8758bf877 # v1.9.1
+        uses: Novavero-AI/install-nova-nix@40a518b5c457f08288fe238b81e3d12140177417 # v1.9.2
         with:
-          version: 0.24.0.0
+          version: 0.25.0.0
       - name: Build and pack the program
         run: nova-nix bundle .
       - name: Save the download
